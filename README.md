@@ -1,0 +1,2 @@
+# Python-To-Do-List-Manager-Console-Based-Task-Management-System-
+Developed a console-based To-Do List Manager in Python to create and manage multiple task lists. Features include creating and deleting lists, adding, removing, searching, and viewing tasks through a menu-driven interface. Implemented using OOP, dictionaries, lists, loops, conditional statements, and CRUD operations for efficient task management.
